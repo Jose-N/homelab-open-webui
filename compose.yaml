@@ -22,4 +22,4 @@ networks:
     external: true
 
 volumes:
-  ollama: {}
+  open-webui:
