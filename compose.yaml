@@ -29,6 +29,7 @@ services:
       - searxng-data:/var/cache/searxng
     environment:
       - SEARXNG_BASE_URL=https://searxng.internal.darkfleetlabs.com/
+      - SEARXNG_SECRET=${SEARXNG_SECRET:?set SEARXNG_SECRET in the Komodo stack environment}
     labels:
       - "traefik.enable=true"
       - "traefik.docker.network=traefik"

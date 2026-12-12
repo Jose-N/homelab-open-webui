@@ -1,4 +1,9 @@
+# Minimal overrides. Everything else comes from the image defaults.
+# https://docs.searxng.org/admin/settings/settings.html#use-default-settings
+use_default_settings: true
+
 search:
   formats:
     - html
     - json
+  autocomplete: "duckduckgo"
